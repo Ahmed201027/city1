@@ -1,0 +1,401 @@
+{
+  "generatedAt": "2027-01-01T20:05:38.429Z",
+  "loaded": true,
+  "hoursAdvanced": 8,
+  "from": {
+    "day": 1,
+    "timeMin": 1170
+  },
+  "to": {
+    "day": 2,
+    "timeMin": 210
+  },
+  "before": {
+    "citizens": 40,
+    "wealth": 12433,
+    "treasury": 12163,
+    "happiness": 86,
+    "marriages": 0,
+    "divorces": 0,
+    "crimes": 0,
+    "evictions": 0,
+    "bankruptcies": 0,
+    "strikes": 0,
+    "codex": 5
+  },
+  "after": {
+    "citizens": 40,
+    "wealth": 12209,
+    "treasury": 11941,
+    "happiness": 80,
+    "marriages": 0,
+    "divorces": 0,
+    "crimes": 0,
+    "evictions": 0,
+    "bankruptcies": 0,
+    "strikes": 0,
+    "codex": 7
+  },
+  "headline": "المدينة عاشت 8 ساعة · مواطنين 40 → 40 · جواز 0 · طلاق 0 · جرايم 0 · طرد 0 · الخزينة 12163 → 11941",
+  "events": [
+    {
+      "id": "log96",
+      "day": 2,
+      "timeMin": 102,
+      "kind": "SYSTEM",
+      "text": "🧩 مالك عدّل كود المدينة: معدل الخلفة من 1.2 إلى 1.4.",
+      "citizenId": "x5",
+      "importance": 6
+    },
+    {
+      "id": "log60",
+      "day": 1,
+      "timeMin": 1280,
+      "kind": "SOCIAL",
+      "text": "💡 عمر اخترع «فرن يعمل بالطاقة الشمسية» واستفادت المدينة منه.",
+      "citizenId": "c3",
+      "importance": 6
+    },
+    {
+      "id": "log59",
+      "day": 1,
+      "timeMin": 1276,
+      "kind": "ORDER",
+      "text": "📜 طارق قدّم عريضة للحاكم: طلب تعديل قانون في المدينة (رسوم 25 كريدت).",
+      "citizenId": "c1",
+      "importance": 6
+    },
+    {
+      "id": "log55",
+      "day": 1,
+      "timeMin": 1258,
+      "kind": "ORDER",
+      "text": "📜 نور قدّم عريضة للحاكم: طلب تعديل قانون في المدينة (رسوم 25 كريدت).",
+      "citizenId": "c9",
+      "importance": 6
+    },
+    {
+      "id": "log51",
+      "day": 1,
+      "timeMin": 1186,
+      "kind": "SYSTEM",
+      "text": "🧩 ليلى عدّل كود المدينة: الحد الأدنى للأجر من 55 إلى 65.",
+      "citizenId": "c7",
+      "importance": 6
+    },
+    {
+      "id": "log98",
+      "day": 2,
+      "timeMin": 112,
+      "kind": "ECON",
+      "text": "🚪 حلا استقال من عيادة المدينة.",
+      "citizenId": "x8",
+      "importance": 5
+    },
+    {
+      "id": "log87",
+      "day": 2,
+      "timeMin": 50,
+      "kind": "ECON",
+      "text": "🚪 آدم استقال من المخبز المركزي.",
+      "citizenId": "c5",
+      "importance": 5
+    },
+    {
+      "id": "log67",
+      "day": 1,
+      "timeMin": 1398,
+      "kind": "ECON",
+      "text": "🚪 حمزة استقال من المزرعة الحضرية.",
+      "citizenId": "x3",
+      "importance": 5
+    },
+    {
+      "id": "log82",
+      "day": 2,
+      "timeMin": 1438,
+      "kind": "ECON",
+      "text": "رانيا اتشغّل مقاول في موقع البناء.",
+      "citizenId": "x28",
+      "importance": 4
+    },
+    {
+      "id": "log81",
+      "day": 2,
+      "timeMin": 1438,
+      "kind": "ECON",
+      "text": "مصطفى اتشغّل عامل حصاد في المزرعة الحضرية.",
+      "citizenId": "x25",
+      "importance": 4
+    },
+    {
+      "id": "log80",
+      "day": 2,
+      "timeMin": 1438,
+      "kind": "ECON",
+      "text": "نادية اتشغّل عامل حصاد في المزرعة الحضرية.",
+      "citizenId": "x24",
+      "importance": 4
+    },
+    {
+      "id": "log79",
+      "day": 2,
+      "timeMin": 1438,
+      "kind": "ECON",
+      "text": "حسن اتشغّل مزارعة في المزرعة الحضرية.",
+      "citizenId": "x21",
+      "importance": 4
+    },
+    {
+      "id": "log78",
+      "day": 2,
+      "timeMin": 1438,
+      "kind": "ECON",
+      "text": "زياد اتشغّل عامل ورشة في ورشة التقنية والتجميع.",
+      "citizenId": "x19",
+      "importance": 4
+    },
+    {
+      "id": "log77",
+      "day": 2,
+      "timeMin": 1438,
+      "kind": "ECON",
+      "text": "ياسمين اتشغّل فني تجميع في ورشة التقنية والتجميع.",
+      "citizenId": "x18",
+      "importance": 4
+    },
+    {
+      "id": "log76",
+      "day": 2,
+      "timeMin": 1438,
+      "kind": "ECON",
+      "text": "حمزة اتشغّل مساعد فرن في المخبز المركزي.",
+      "citizenId": "x3",
+      "importance": 4
+    },
+    {
+      "id": "log75",
+      "day": 2,
+      "timeMin": 1438,
+      "kind": "SOCIAL",
+      "text": "هبة انضم لنقابة العمال.",
+      "citizenId": "c11",
+      "importance": 4
+    },
+    {
+      "id": "log70",
+      "day": 1,
+      "timeMin": 1428,
+      "kind": "ECON",
+      "text": "سارة سدّد 140 كريدت من دينه.",
+      "citizenId": "c8",
+      "importance": 4
+    },
+    {
+      "id": "log83",
+      "day": 2,
+      "timeMin": 1438,
+      "kind": "SYSTEM",
+      "text": "بداية يوم 2. الخزينة 11940 كريدت، البطالة 48%، كيانات المدينة 40/60.",
+      "importance": 2
+    },
+    {
+      "id": "log74",
+      "day": 2,
+      "timeMin": 1438,
+      "kind": "ECON",
+      "text": "ريم كسب 60 كريدت من بسطة ريم.",
+      "citizenId": "c12",
+      "importance": 2
+    },
+    {
+      "id": "log73",
+      "day": 2,
+      "timeMin": 1438,
+      "kind": "ECON",
+      "text": "سارة كسب 152 كريدت من بسطة سارة.",
+      "citizenId": "c8",
+      "importance": 2
+    },
+    {
+      "id": "log72",
+      "day": 2,
+      "timeMin": 1438,
+      "kind": "ECON",
+      "text": "كريم كسب 28 كريدت من بسطة كريم.",
+      "citizenId": "c2",
+      "importance": 2
+    },
+    {
+      "id": "log69",
+      "day": 1,
+      "timeMin": 1410,
+      "kind": "ECON",
+      "text": "حمزة قبض 0 كريدت من المزرعة الحضرية.",
+      "citizenId": "x3",
+      "importance": 2
+    },
+    {
+      "id": "log66",
+      "day": 1,
+      "timeMin": 1394,
+      "kind": "SYSTEM",
+      "text": "علي جمع بيانات ودرّب موديله (38%).",
+      "citizenId": "x23",
+      "importance": 2
+    },
+    {
+      "id": "log62",
+      "day": 1,
+      "timeMin": 1292,
+      "kind": "ECON",
+      "text": "يوسف قبض 41 كريدت من ورشة التقنية والتجميع.",
+      "citizenId": "x1",
+      "importance": 2
+    },
+    {
+      "id": "log61",
+      "day": 1,
+      "timeMin": 1292,
+      "kind": "ECON",
+      "text": "عمر قبض 59 كريدت من قسم الأمن.",
+      "citizenId": "c3",
+      "importance": 2
+    },
+    {
+      "id": "log57",
+      "day": 1,
+      "timeMin": 1274,
+      "kind": "ECON",
+      "text": "ليلى قبض 59 كريدت من عيادة المدينة.",
+      "citizenId": "c7",
+      "importance": 2
+    },
+    {
+      "id": "log56",
+      "day": 1,
+      "timeMin": 1270,
+      "kind": "ECON",
+      "text": "نور قبض 59 كريدت من مدرسة المدينة.",
+      "citizenId": "c9",
+      "importance": 2
+    },
+    {
+      "id": "log53",
+      "day": 1,
+      "timeMin": 1228,
+      "kind": "ECON",
+      "text": "هبة قبض 61 كريدت من ورشة التقنية والتجميع.",
+      "citizenId": "c11",
+      "importance": 2
+    },
+    {
+      "id": "log52",
+      "day": 1,
+      "timeMin": 1216,
+      "kind": "SYSTEM",
+      "text": "هبة جمع بيانات ودرّب موديله (40%).",
+      "citizenId": "c11",
+      "importance": 2
+    },
+    {
+      "id": "log50",
+      "day": 1,
+      "timeMin": 1184,
+      "kind": "ECON",
+      "text": "زياد قبض 50 كريدت من المخبز المركزي.",
+      "citizenId": "c4",
+      "importance": 2
+    },
+    {
+      "id": "log105",
+      "day": 2,
+      "timeMin": 200,
+      "kind": "SOCIAL",
+      "text": "لينا أكل.",
+      "citizenId": "x6",
+      "importance": 1
+    },
+    {
+      "id": "log104",
+      "day": 2,
+      "timeMin": 184,
+      "kind": "SOCIAL",
+      "text": "جنى أكل.",
+      "citizenId": "x4",
+      "importance": 1
+    },
+    {
+      "id": "log103",
+      "day": 2,
+      "timeMin": 170,
+      "kind": "SOCIAL",
+      "text": "رانيا أكل.",
+      "citizenId": "x28",
+      "importance": 1
+    },
+    {
+      "id": "log102",
+      "day": 2,
+      "timeMin": 156,
+      "kind": "SOCIAL",
+      "text": "نادية أكل.",
+      "citizenId": "x24",
+      "importance": 1
+    },
+    {
+      "id": "log101",
+      "day": 2,
+      "timeMin": 144,
+      "kind": "SOCIAL",
+      "text": "شهد أكل.",
+      "citizenId": "x12",
+      "importance": 1
+    },
+    {
+      "id": "log100",
+      "day": 2,
+      "timeMin": 142,
+      "kind": "SOCIAL",
+      "text": "إبراهيم أكل.",
+      "citizenId": "x27",
+      "importance": 1
+    },
+    {
+      "id": "log99",
+      "day": 2,
+      "timeMin": 128,
+      "kind": "SOCIAL",
+      "text": "أمير أكل.",
+      "citizenId": "x7",
+      "importance": 1
+    },
+    {
+      "id": "log97",
+      "day": 2,
+      "timeMin": 112,
+      "kind": "SOCIAL",
+      "text": "حلا أكل.",
+      "citizenId": "x8",
+      "importance": 1
+    },
+    {
+      "id": "log95",
+      "day": 2,
+      "timeMin": 100,
+      "kind": "SOCIAL",
+      "text": "سيف جامل سامي وضحّكه.",
+      "citizenId": "x11",
+      "importance": 1
+    },
+    {
+      "id": "log94",
+      "day": 2,
+      "timeMin": 100,
+      "kind": "SOCIAL",
+      "text": "سيف أكل.",
+      "citizenId": "x11",
+      "importance": 1
+    }
+  ]
+}
