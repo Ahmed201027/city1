@@ -1,6 +1,6 @@
-# Optional: run the city 24/7 on GitHub's free runners.
-# Each run advances the sim and commits public/state.json back to the repo,
-# so the deployed site always shows the latest city state.
+# Runs the city 24/7 on GitHub's free runners.
+# Each run advances the sim and commits state.json / digest.json at the repo root,
+# which is what the deployed page fetches on boot.
 name: city-tick
 on:
   schedule:
@@ -16,17 +16,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm ci || npm install
-      - run: npm run tick:bundle
-      - run: node scripts/tick.mjs 3
+      - name: Advance the city (3 game hours)
+        env:
+          CITY_STATE: state.json
+          CITY_DIGEST: digest.json
+        run: node tick.mjs 3
       - name: Commit state
         run: |
-          # The deployed page fetches state.json / digest.json from the site root,
-          # so mirror the tick output there as well as in public/.
-          cp public/state.json state.json
-          cp public/digest.json digest.json
           git config user.name "city-bot"
           git config user.email "city-bot@users.noreply.github.com"
-          git add public/state.json public/digest.json state.json digest.json
+          git add state.json digest.json
           git commit -m "tick: advance city" || echo "no changes"
           git push
