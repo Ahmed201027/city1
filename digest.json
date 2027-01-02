@@ -1,29 +1,16 @@
 {
-  "generatedAt": "2027-01-02T01:12:11.396Z",
+  "generatedAt": "2027-01-02T07:43:26.902Z",
   "loaded": true,
   "hoursAdvanced": 3,
   "from": {
     "day": 2,
-    "timeMin": 390
+    "timeMin": 570
   },
   "to": {
     "day": 2,
-    "timeMin": 570
+    "timeMin": 750
   },
   "before": {
-    "citizens": 40,
-    "wealth": 12209,
-    "treasury": 11978,
-    "happiness": 80,
-    "marriages": 0,
-    "divorces": 0,
-    "crimes": 0,
-    "evictions": 0,
-    "bankruptcies": 0,
-    "strikes": 0,
-    "codex": 7
-  },
-  "after": {
     "citizens": 40,
     "wealth": 12124,
     "treasury": 12005,
@@ -36,213 +23,109 @@
     "strikes": 0,
     "codex": 7
   },
-  "headline": "المدينة عاشت 3 ساعة · مواطنين 40 → 40 · جواز 0 · طلاق 0 · جرايم 0 · طرد 0 · الخزينة 11978 → 12005",
+  "after": {
+    "citizens": 40,
+    "wealth": 12088,
+    "treasury": 12007,
+    "happiness": 78,
+    "marriages": 0,
+    "divorces": 0,
+    "crimes": 0,
+    "evictions": 0,
+    "bankruptcies": 0,
+    "strikes": 0,
+    "codex": 8
+  },
+  "headline": "المدينة عاشت 3 ساعة · مواطنين 40 → 40 · جواز 0 · طلاق 0 · جرايم 0 · طرد 0 · الخزينة 12005 → 12007",
   "events": [
     {
-      "id": "log139",
+      "id": "log149",
       "day": 2,
-      "timeMin": 532,
-      "kind": "ORDER",
-      "text": "📜 لينا قدّم عريضة للحاكم: طلب تعديل قانون في المدينة (رسوم 25 كريدت).",
-      "citizenId": "x6",
+      "timeMin": 688,
+      "kind": "SYSTEM",
+      "text": "🧩 حمزة عدّل كود المدينة: معدل الخلفة من 1.4 إلى 1.6.",
+      "citizenId": "x3",
       "importance": 6
     },
     {
-      "id": "log128",
+      "id": "log150",
       "day": 2,
-      "timeMin": 442,
+      "timeMin": 734,
       "kind": "ECON",
-      "text": "🚪 ملك استقال من المزرعة الحضرية.",
-      "citizenId": "x2",
+      "text": "🚪 سارة استقال من بسطة سارة.",
+      "citizenId": "c8",
       "importance": 5
     },
     {
-      "id": "log125",
+      "id": "log143",
       "day": 2,
-      "timeMin": 440,
+      "timeMin": 620,
       "kind": "ECON",
-      "text": "🚪 يوسف استقال من ورشة التقنية والتجميع.",
-      "citizenId": "x1",
+      "text": "🚪 ياسمين استقال من ورشة التقنية والتجميع.",
+      "citizenId": "x18",
       "importance": 5
     },
     {
-      "id": "log120",
+      "id": "log147",
       "day": 2,
-      "timeMin": 394,
-      "kind": "ECON",
-      "text": "نور غيّر مهنته لـطبيبة في عيادة المدينة بـ90 كريدت.",
-      "citizenId": "c9",
-      "importance": 5
-    },
-    {
-      "id": "log135",
-      "day": 2,
-      "timeMin": 500,
+      "timeMin": 658,
       "kind": "SYSTEM",
-      "text": "مازن جمع بيانات ودرّب موديله (39%).",
+      "text": "سارة جمع بيانات ودرّب موديله (37%).",
+      "citizenId": "c8",
+      "importance": 2
+    },
+    {
+      "id": "log141",
+      "day": 2,
+      "timeMin": 576,
+      "kind": "SYSTEM",
+      "text": "مازن جمع بيانات ودرّب موديله (78%).",
       "citizenId": "x17",
       "importance": 2
     },
     {
-      "id": "log131",
+      "id": "log148",
       "day": 2,
-      "timeMin": 462,
-      "kind": "SYSTEM",
-      "text": "فريدة جمع بيانات ودرّب موديله (34%).",
-      "citizenId": "x20",
-      "importance": 2
-    },
-    {
-      "id": "log119",
-      "day": 2,
-      "timeMin": 392,
+      "timeMin": 688,
       "kind": "SOCIAL",
-      "text": "سامي قال لـدينا كلام عن ريم.",
-      "citizenId": "c6",
-      "importance": 2
-    },
-    {
-      "id": "log140",
-      "day": 2,
-      "timeMin": 560,
-      "kind": "ECON",
-      "text": "علي اشترى طعام.",
-      "citizenId": "x23",
+      "text": "حمزة أكل.",
+      "citizenId": "x3",
       "importance": 1
     },
     {
-      "id": "log137",
+      "id": "log146",
       "day": 2,
-      "timeMin": 530,
-      "kind": "ECON",
-      "text": "سلمى اشترى مؤونة لبيته.",
-      "citizenId": "x22",
-      "importance": 1
-    },
-    {
-      "id": "log136",
-      "day": 2,
-      "timeMin": 518,
+      "timeMin": 652,
       "kind": "SOCIAL",
-      "text": "هند أكل.",
-      "citizenId": "x26",
+      "text": "دينا أكل.",
+      "citizenId": "x14",
       "importance": 1
     },
     {
-      "id": "log134",
+      "id": "log145",
       "day": 2,
-      "timeMin": 492,
-      "kind": "SOCIAL",
-      "text": "سارة أكل.",
-      "citizenId": "c8",
-      "importance": 1
-    },
-    {
-      "id": "log133",
-      "day": 2,
-      "timeMin": 470,
-      "kind": "SOCIAL",
-      "text": "ليلى أكل.",
-      "citizenId": "c7",
-      "importance": 1
-    },
-    {
-      "id": "log132",
-      "day": 2,
-      "timeMin": 466,
-      "kind": "SOCIAL",
-      "text": "مالك أكل.",
-      "citizenId": "x5",
-      "importance": 1
-    },
-    {
-      "id": "log130",
-      "day": 2,
-      "timeMin": 444,
-      "kind": "SOCIAL",
-      "text": "عمر أكل.",
-      "citizenId": "c3",
-      "importance": 1
-    },
-    {
-      "id": "log129",
-      "day": 2,
-      "timeMin": 442,
+      "timeMin": 622,
       "kind": "ECON",
       "text": "لمار اشترى مؤونة لبيته.",
       "citizenId": "x16",
       "importance": 1
     },
     {
-      "id": "log127",
+      "id": "log144",
       "day": 2,
-      "timeMin": 442,
+      "timeMin": 622,
       "kind": "SOCIAL",
-      "text": "ملك أكل.",
-      "citizenId": "x2",
+      "text": "لمار أكل.",
+      "citizenId": "x16",
       "importance": 1
     },
     {
-      "id": "log126",
+      "id": "log142",
       "day": 2,
-      "timeMin": 442,
-      "kind": "SOCIAL",
-      "text": "مريم أكل.",
-      "citizenId": "c10",
-      "importance": 1
-    },
-    {
-      "id": "log124",
-      "day": 2,
-      "timeMin": 440,
-      "kind": "SOCIAL",
-      "text": "يوسف أكل.",
-      "citizenId": "x1",
-      "importance": 1
-    },
-    {
-      "id": "log123",
-      "day": 2,
-      "timeMin": 430,
-      "kind": "SOCIAL",
-      "text": "خالد أكل.",
-      "citizenId": "x9",
-      "importance": 1
-    },
-    {
-      "id": "log122",
-      "day": 2,
-      "timeMin": 418,
-      "kind": "SOCIAL",
-      "text": "روان أكل.",
-      "citizenId": "x10",
-      "importance": 1
-    },
-    {
-      "id": "log121",
-      "day": 2,
-      "timeMin": 412,
-      "kind": "SOCIAL",
-      "text": "طارق أكل.",
-      "citizenId": "c1",
-      "importance": 1
-    },
-    {
-      "id": "log118",
-      "day": 2,
-      "timeMin": 392,
-      "kind": "SOCIAL",
-      "text": "نور أكل.",
-      "citizenId": "c9",
-      "importance": 1
-    },
-    {
-      "id": "log117",
-      "day": 2,
-      "timeMin": 392,
-      "kind": "SOCIAL",
-      "text": "كريم أكل.",
-      "citizenId": "c2",
+      "timeMin": 614,
+      "kind": "ECON",
+      "text": "بلال اشترى طعام.",
+      "citizenId": "x13",
       "importance": 1
     }
   ]
